@@ -1,0 +1,18 @@
+{
+  "name": "gummidot's VPM Packages",
+  "id": "com.gummidot.vpm-listing",
+  "url": "https://gummidot.github.io/vpm-listing/index.json",
+  "author": {
+    "name": "gummidot",
+    "url": "https://github.com/gummidot"
+  },
+  "description": "VRChat packages by gummidot",
+  "infoLink": {
+    "url": "https://github.com/gummidot/vpm-listing",
+    "text": "View on GitHub"
+  },
+  "githubRepos": [
+    "gummidot/VRCWorldDrop"
+  ],
+  "packages": []
+}
